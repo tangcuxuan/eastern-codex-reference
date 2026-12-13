@@ -1,0 +1,116 @@
+{
+  "schema": "https://easterncodex.com/tools/five-elements",
+  "version": "1.0.0",
+  "license": "CC-BY-4.0",
+  "updated": "2026-12-14",
+  "methodology": {
+    "trueSolarTime": "Local Apparent Solar Time = Civil Standard Time (with historical IANA DST removed) + 4 min/degree longitude offset from standard meridian + Spencer (1971) Equation of Time",
+    "baziCalendar": "Astronomical 24 Solar Terms (exact Li Chun minute for Year Pillar; 12 Jie sectional solar terms for Month Pillar)",
+    "ziWeiCalendar": "Traditional Chinese Lunisolar Calendar (Lunar Year, Month, Day, and 2-hour Shichen with 23:00 Late Zi advancing to next lunar day)"
+  },
+  "benchmarks": [
+    {
+      "id": "lichun-before-boundary-1990",
+      "category": "solar-term-year-boundary",
+      "description": "Born between Chinese New Year (Jan 27, 1990) and Li Chun (Feb 4, 1990 10:14 CST)",
+      "input": {
+        "date": "1990-01-30",
+        "time": "12:00",
+        "city": "Beijing",
+        "longitude": 116.4074,
+        "timezone": "Asia/Shanghai"
+      },
+      "expected": {
+        "baziYearPillar": "己巳 (Ji-Si / Snake)",
+        "folkLunarYear": "庚午 (Geng-Wu / Horse)",
+        "note": "Demonstrates why BaZi follows Li Chun rather than Lunar New Year."
+      }
+    },
+    {
+      "id": "lichun-exact-minute-2024-before",
+      "category": "solar-term-exact-minute",
+      "description": "Minutes before 2024 Li Chun (2024-02-04 16:27 CST)",
+      "input": {
+        "date": "2024-02-04",
+        "time": "16:10",
+        "city": "Shanghai",
+        "longitude": 121.4737,
+        "timezone": "Asia/Shanghai"
+      },
+      "expected": {
+        "baziYearPillar": "癸卯 (Gui-Mao)",
+        "baziMonthPillar": "乙丑 (Yi-Chou)"
+      }
+    },
+    {
+      "id": "lichun-exact-minute-2024-after",
+      "category": "solar-term-exact-minute",
+      "description": "Minutes after 2024 Li Chun (2024-02-04 16:27 CST)",
+      "input": {
+        "date": "2024-02-04",
+        "time": "16:45",
+        "city": "Shanghai",
+        "longitude": 121.4737,
+        "timezone": "Asia/Shanghai"
+      },
+      "expected": {
+        "baziYearPillar": "甲辰 (Jia-Chen)",
+        "baziMonthPillar": "丙寅 (Bing-Yin)"
+      }
+    },
+    {
+      "id": "china-historical-dst-1988",
+      "category": "historical-dst",
+      "description": "China observed Daylight Saving Time (UTC+9) in summer 1986–1991",
+      "input": {
+        "date": "1988-07-15",
+        "time": "12:00",
+        "city": "Beijing",
+        "longitude": 116.4074,
+        "timezone": "Asia/Shanghai"
+      },
+      "expected": {
+        "dstRemovedMinutes": -60,
+        "longitudeOffsetMinutes": -14.4,
+        "equationOfTimeApproxMinutes": -6,
+        "trueSolarTimeApprox": "10:40",
+        "note": "Without historical DST removal, civil 12:00 would misplace the birth in Wu Hour (11:00–13:00) instead of Si Hour (09:00–11:00)."
+      }
+    },
+    {
+      "id": "cross-day-rollback-urumqi",
+      "category": "longitude-cross-day",
+      "description": "Far-west longitude in UTC+8 zone rolls back across midnight into the previous solar day",
+      "input": {
+        "date": "1995-05-10",
+        "time": "00:45",
+        "city": "Urumqi",
+        "longitude": 87.6168,
+        "timezone": "Asia/Shanghai"
+      },
+      "expected": {
+        "longitudeOffsetMinutes": -129.5,
+        "solarDate": "1995-05-09",
+        "trueSolarTimeApprox": "22:39",
+        "hourBranch": "亥 (Hai, 21:00–23:00)",
+        "note": "Civil time is early May 10, but True Solar Time is still late evening May 9."
+      }
+    },
+    {
+      "id": "late-zi-hour-ziwei",
+      "category": "late-zi-boundary",
+      "description": "23:00–24:00 Late Zi advances to next lunar day in classical Zi Wei Dou Shu and Tang Bone Weight",
+      "input": {
+        "date": "1994-08-15",
+        "time": "23:30",
+        "city": "Shanghai",
+        "longitude": 121.4737,
+        "timezone": "Asia/Shanghai"
+      },
+      "expected": {
+        "ziWeiLunarDayTransition": "Advances to next lunar day with Zi hour branch",
+        "boneWeightTransition": "Advances to next lunar day with Zi hour weight"
+      }
+    }
+  ]
+}

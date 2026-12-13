@@ -1,0 +1,1116 @@
+{
+  "schema": "https://easterncodex.com/glossary",
+  "version": "1.0.0",
+  "license": "CC-BY-4.0",
+  "updated": "2026-12-14",
+  "source": "https://easterncodex.com/glossary",
+  "counts": {
+    "terms": 77,
+    "dangerousTerms": 15,
+    "falseFriends": 10,
+    "doNotTranslate": 17
+  },
+  "terms": [
+    {
+      "id": "qi",
+      "hanzi": "氣 / 气",
+      "pinyin": "qì",
+      "termEn": "Qi",
+      "tier": "B",
+      "category": "Core Concepts",
+      "shortEn": "Unified matter-activity substrate of classical Chinese cosmology—not measurable physical energy.",
+      "shortZh": "质料与活动的合一，传统宇宙观之本源，并非物理学意义的 energy。",
+      "avoidEn": "energy, vital energy, life force"
+    },
+    {
+      "id": "yin-yang",
+      "hanzi": "陰陽 / 阴阳",
+      "pinyin": "yīn yáng",
+      "termEn": "Yin-Yang",
+      "tier": "B",
+      "category": "Core Concepts",
+      "shortEn": "Interdependent, mutually transforming polar modes rather than moral opposites.",
+      "shortZh": "一对相互依存、相互转化的动态样态，而非善恶对立。"
+    },
+    {
+      "id": "wu-xing",
+      "hanzi": "五行",
+      "pinyin": "wǔ xíng",
+      "termEn": "Five Phases (Wu Xing)",
+      "tier": "B",
+      "category": "Core Concepts",
+      "shortEn": "Five dynamic modes of movement and transformation (Wood, Fire, Earth, Metal, Water)—processes, not static substances.",
+      "shortZh": "木火土金水五种动态运行方式，重过程流转而非静态构成物质。",
+      "avoidEn": "Five Elements (as literal Greek-style materials)",
+      "relatedHref": "/tools/five-elements",
+      "relatedLabelEn": "Five Elements Workbench",
+      "relatedLabelZh": "五行八字案台"
+    },
+    {
+      "id": "tian-gan",
+      "hanzi": "天干",
+      "pinyin": "tiān gān",
+      "termEn": "Heavenly Stems",
+      "tier": "A",
+      "category": "Core Concepts",
+      "shortEn": "Ten celestial markers crossing the Five Phases with Yin and Yang polarity.",
+      "shortZh": "甲至癸十个天干，即五行与阴阳交叉组合而成的十种基本状态。"
+    },
+    {
+      "id": "di-zhi",
+      "hanzi": "地支",
+      "pinyin": "dì zhī",
+      "termEn": "Earthly Branches",
+      "tier": "A",
+      "category": "Core Concepts",
+      "shortEn": "Twelve terrestrial markers encoding double-hours, months, directions, and seasonal phases.",
+      "shortZh": "子至亥十二地支，兼表时间、月份、方位与四季气候。"
+    },
+    {
+      "id": "gan-zhi",
+      "hanzi": "干支",
+      "pinyin": "gān zhī",
+      "termEn": "Stems and Branches / Ganzhi",
+      "tier": "A/B",
+      "category": "Core Concepts",
+      "shortEn": "The dual-coordinate Chinese calendrical system pairing Heavenly Stems with Earthly Branches.",
+      "shortZh": "天干与地支两套坐标合用的中国传统纪日、纪年、纪时体系。",
+      "relatedHref": "/timeline#shang-oracle-bones",
+      "relatedLabelEn": "Shang Dynasty Origins",
+      "relatedLabelZh": "溯源商代甲骨"
+    },
+    {
+      "id": "sexagenary-cycle",
+      "hanzi": "六十甲子",
+      "pinyin": "liù shí jiǎ zǐ",
+      "termEn": "Sexagenary Cycle",
+      "tier": "A",
+      "category": "Core Concepts",
+      "shortEn": "The 60-pair least-common-multiple cycle advancing 10 Stems and 12 Branches in lockstep.",
+      "shortZh": "十天干与十二地支阳配阳、阴配阴同步推进而成的六十甲子大循环。"
+    },
+    {
+      "id": "taiji",
+      "hanzi": "太極 / 太极",
+      "pinyin": "tài jí",
+      "termEn": "Taiji",
+      "tier": "C",
+      "category": "Core Concepts",
+      "shortEn": "The undifferentiated wholeness prior to Yin-Yang division.",
+      "shortZh": "阴阳未分之前的整全状态。"
+    },
+    {
+      "id": "bagua",
+      "hanzi": "八卦",
+      "pinyin": "bā guà",
+      "termEn": "Bagua (Eight Trigrams)",
+      "tier": "B",
+      "category": "Core Concepts",
+      "shortEn": "Eight fundamental three-line symbolic configurations underlying the I Ching.",
+      "shortZh": "由三爻阳阴组合而成的乾坤震巽坎离艮兑八种基本卦象。"
+    },
+    {
+      "id": "hetu-luoshu",
+      "hanzi": "河圖洛書 / 河图洛书",
+      "pinyin": "hé tú luò shū",
+      "termEn": "Hetu and Luoshu",
+      "tier": "B",
+      "category": "Core Concepts",
+      "shortEn": "Two foundational cosmological number diagrams anchoring classical image-number (Xiangshu) theory.",
+      "shortZh": "两幅古典数理河洛图式，为象数易学与九宫体系之源。"
+    },
+    {
+      "id": "jie-qi",
+      "hanzi": "二十四節氣 / 二十四节气",
+      "pinyin": "èr shí sì jié qì",
+      "termEn": "24 Solar Terms",
+      "tier": "A",
+      "category": "Core Concepts",
+      "shortEn": "Twenty-four 15° astronomical checkpoints along the sun’s ecliptic path governing BaZi seasons.",
+      "shortZh": "按太阳黄经每 15° 划分的二十四个天文节点，决定八字年柱与月柱交界。",
+      "relatedHref": "/tools/five-elements",
+      "relatedLabelEn": "Solar Term Window",
+      "relatedLabelZh": "查看出生节气"
+    },
+    {
+      "id": "jie",
+      "hanzi": "節 / 节",
+      "pinyin": "jié",
+      "termEn": "Major Solar Term",
+      "tier": "A",
+      "category": "Core Concepts",
+      "shortEn": "The 12 nodal solar terms (starting with Li Chun) that trigger Month Pillar transitions in BaZi.",
+      "shortZh": "十二节（如立春、惊蛰、清明），专用于八字换年换月，区别于中气。"
+    },
+    {
+      "id": "zhong-qi",
+      "hanzi": "中氣 / 中气",
+      "pinyin": "zhōng qì",
+      "termEn": "Medial Solar Term",
+      "tier": "A",
+      "category": "Core Concepts",
+      "shortEn": "The 12 principal solar terms used to determine Lunar leap months—never used to change BaZi months.",
+      "shortZh": "十二中气（如雨水、春分），农历据无中气之月置闰，但八字不据此换月。"
+    },
+    {
+      "id": "true-solar-time",
+      "hanzi": "真太陽時 / 真太阳时",
+      "pinyin": "zhēn tài yáng shí",
+      "termEn": "True Solar Time",
+      "tier": "A",
+      "category": "Core Concepts",
+      "shortEn": "Local sundial time corrected for historical Daylight Saving Time, longitude offset, and the Equation of Time.",
+      "shortZh": "扣除历史夏令时、修正经度差并叠加天文均时差后的当地真实太阳时间。",
+      "relatedHref": "/about",
+      "relatedLabelEn": "Methodology",
+      "relatedLabelZh": "查看算法凡例"
+    },
+    {
+      "id": "na-yin",
+      "hanzi": "納音 / 纳音",
+      "pinyin": "nà yīn",
+      "termEn": "Nayin",
+      "tier": "B",
+      "category": "Core Concepts",
+      "shortEn": "A classical 30-archetype system pairing every two Gan-Zhi pillars with musical-pitch Five Phases.",
+      "shortZh": "将六十甲子两两配属五音五行的古法体系（如海中金、炉中火、松柏木）。"
+    },
+    {
+      "id": "cang-gan",
+      "hanzi": "藏干",
+      "pinyin": "cáng gān",
+      "termEn": "Hidden Stems",
+      "tier": "A",
+      "category": "Core Concepts",
+      "shortEn": "One to three Heavenly Stems concealed inside each Earthly Branch representing latent seasonal roots.",
+      "shortZh": "地支内部潜藏的一至三个天干（本气、中气、余气），决定五行根基。"
+    },
+    {
+      "id": "bazi",
+      "hanzi": "八字",
+      "pinyin": "bā zì",
+      "termEn": "BaZi (Four Pillars)",
+      "tier": "C",
+      "category": "Fate & Natal Charts",
+      "shortEn": "Four Gan-Zhi pairs (eight characters) for birth year, month, day, and hour under the Solar Term calendar.",
+      "shortZh": "以节气历排出的出生年、月、日、时四组干支共八个字，又称子平八字。",
+      "relatedHref": "/tools/five-elements",
+      "relatedLabelEn": "Open BaZi Workbench",
+      "relatedLabelZh": "进入八字案台"
+    },
+    {
+      "id": "four-pillars",
+      "hanzi": "四柱",
+      "pinyin": "sì zhù",
+      "termEn": "Four Pillars",
+      "tier": "A",
+      "category": "Fate & Natal Charts",
+      "shortEn": "The Year, Month, Day, and Hour Gan-Zhi columns composing a complete BaZi natal chart.",
+      "shortZh": "年柱、月柱、日柱、时柱四组纵向干支结构。"
+    },
+    {
+      "id": "day-master",
+      "hanzi": "日主 / 日干",
+      "pinyin": "rì zhǔ",
+      "termEn": "Day Master",
+      "tier": "A",
+      "category": "Fate & Natal Charts",
+      "shortEn": "The Heavenly Stem of the birth Day Pillar, representing the chart’s core self.",
+      "shortZh": "出生日柱天干，是子平八字中代表“命主自身”的核心锚点。",
+      "relatedHref": "/tools/five-elements",
+      "relatedLabelEn": "Find Your Day Master",
+      "relatedLabelZh": "查询本命日主"
+    },
+    {
+      "id": "da-yun",
+      "hanzi": "大運 / 大运",
+      "pinyin": "dà yùn",
+      "termEn": "Major Luck Cycle",
+      "tier": "A",
+      "category": "Fate & Natal Charts",
+      "shortEn": "Ten-year dynamic chapters derived forward or backward from the Month Pillar.",
+      "shortZh": "由月柱顺推或逆推而成的十年阶段运程，决定不同十年的人生外部气候。"
+    },
+    {
+      "id": "liu-nian",
+      "hanzi": "流年",
+      "pinyin": "liú nián",
+      "termEn": "Annual Pillar",
+      "tier": "A",
+      "category": "Fate & Natal Charts",
+      "shortEn": "The Gan-Zhi pillar of any given calendar year interacting with the natal chart and Major Luck Cycle.",
+      "shortZh": "每一年对应的岁君干支，与原局和大运共同作用。"
+    },
+    {
+      "id": "ten-gods",
+      "hanzi": "十神",
+      "pinyin": "shí shén",
+      "termEn": "Ten Gods",
+      "tier": "B",
+      "category": "Fate & Natal Charts",
+      "shortEn": "Ten relational archetypes (not literal deities) measuring how other stems relate to the Day Master.",
+      "shortZh": "十种关系符号（比劫、食伤、正偏财、官杀、正偏印），英文习译 Ten Gods 但绝非神明。"
+    },
+    {
+      "id": "direct-officer",
+      "hanzi": "正官",
+      "pinyin": "zhèng guān",
+      "termEn": "Direct Officer",
+      "tier": "A",
+      "category": "Fate & Natal Charts",
+      "shortEn": "Ten God of opposite polarity controlling the Day Master—structure, discipline, and accountability, not a government post.",
+      "shortZh": "十神之一（异性克我），主秩序、规矩与责任，并非字面政府官员。",
+      "avoidEn": "government official"
+    },
+    {
+      "id": "seven-killings",
+      "hanzi": "七殺 / 七杀",
+      "pinyin": "qī shā",
+      "termEn": "Seven Killings",
+      "tier": "A",
+      "category": "Fate & Natal Charts",
+      "shortEn": "Ten God of same polarity controlling the Day Master—pressure, courage, and decisive drive.",
+      "shortZh": "十神之一（偏官，同性克我），主魄力、危机应对与高强度挑战。"
+    },
+    {
+      "id": "direct-wealth",
+      "hanzi": "正財 / 正财",
+      "pinyin": "zhèng cái",
+      "termEn": "Direct Wealth",
+      "tier": "A",
+      "category": "Fate & Natal Charts",
+      "shortEn": "Ten God of opposite polarity controlled by the Day Master—steady earned resources and stewardship.",
+      "shortZh": "十神之一（异性我克），主稳健积累、务实经营与固定回报。"
+    },
+    {
+      "id": "indirect-wealth",
+      "hanzi": "偏財 / 偏财",
+      "pinyin": "piān cái",
+      "termEn": "Indirect Wealth",
+      "tier": "A",
+      "category": "Fate & Natal Charts",
+      "shortEn": "Ten God of same polarity controlled by the Day Master—opportunistic enterprise, circulation, and generosity.",
+      "shortZh": "十神之一（同性我克），主商业嗅觉、流动资源与广结善缘。"
+    },
+    {
+      "id": "eating-god",
+      "hanzi": "食神",
+      "pinyin": "shí shén",
+      "termEn": "Eating God",
+      "tier": "B",
+      "category": "Fate & Natal Charts",
+      "shortEn": "Ten God of same polarity generated by the Day Master—measured creative output, craft, and composure.",
+      "shortZh": "十神之一（同性我生），主温和才华、技艺沉淀与生活品味。"
+    },
+    {
+      "id": "hurting-officer",
+      "hanzi": "傷官 / 伤官",
+      "pinyin": "shāng guān",
+      "termEn": "Hurting Officer",
+      "tier": "A",
+      "category": "Fate & Natal Charts",
+      "shortEn": "Ten God of opposite polarity generated by the Day Master—unconventional expression, critique, and innovation.",
+      "shortZh": "十神之一（异性我生），主锋芒表达、打破常规与创造力。"
+    },
+    {
+      "id": "direct-resource",
+      "hanzi": "正印",
+      "pinyin": "zhèng yìn",
+      "termEn": "Direct Resource",
+      "tier": "A",
+      "category": "Fate & Natal Charts",
+      "shortEn": "Ten God of opposite polarity generating the Day Master—mentorship, scholarship, and steady backing.",
+      "shortZh": "十神之一（异性生我），主正统学识、庇护支持与仁厚定力。"
+    },
+    {
+      "id": "indirect-resource",
+      "hanzi": "偏印",
+      "pinyin": "piān yìn",
+      "termEn": "Indirect Resource",
+      "tier": "A",
+      "category": "Fate & Natal Charts",
+      "shortEn": "Ten God of same polarity generating the Day Master—specialized insight, intuition, and lateral thinking.",
+      "shortZh": "十神之一（同性生我），主独门洞察、偏科深研与敏锐直觉。"
+    },
+    {
+      "id": "friend",
+      "hanzi": "比肩",
+      "pinyin": "bǐ jiān",
+      "termEn": "Friend",
+      "tier": "A",
+      "category": "Fate & Natal Charts",
+      "shortEn": "Ten God sharing the Day Master’s phase and polarity—peers, autonomy, and equal partnership.",
+      "shortZh": "十神之一（同性同我），主独立意志、同辈协作与平起平坐。"
+    },
+    {
+      "id": "rob-wealth",
+      "hanzi": "劫財 / 劫财",
+      "pinyin": "jié cái",
+      "termEn": "Rob Wealth",
+      "tier": "A",
+      "category": "Fate & Natal Charts",
+      "shortEn": "Ten God sharing the Day Master’s phase with opposite polarity—competitive drive and bold alliance.",
+      "shortZh": "十神之一（异性同我），主竞争意识、行动力与资源博弈。"
+    },
+    {
+      "id": "yong-shen",
+      "hanzi": "用神",
+      "pinyin": "yòng shén",
+      "termEn": "Favorable Element (BaZi) / Focus Line (Liu Yao)",
+      "tier": "B",
+      "category": "Fate & Natal Charts",
+      "shortEn": "Homonym across systems: the balancing element needed by a BaZi chart, or the target hexagram line in Liu Yao.",
+      "shortZh": "跨体系同形异义词：八字中指平衡全局之关键五行，六爻中则指代表所问之事的目标爻位。",
+      "avoidEn": "Useful God"
+    },
+    {
+      "id": "ge-ju",
+      "hanzi": "格局",
+      "pinyin": "gé jú",
+      "termEn": "Pattern",
+      "tier": "A",
+      "category": "Fate & Natal Charts",
+      "shortEn": "The overarching structural architecture of a BaZi chart anchored in the Month Branch.",
+      "shortZh": "以月令本气与透干立纲而成的命局整体结构类型。"
+    },
+    {
+      "id": "wang-shuai",
+      "hanzi": "旺衰",
+      "pinyin": "wàng shuāi",
+      "termEn": "Strength and Weakness",
+      "tier": "A",
+      "category": "Fate & Natal Charts",
+      "shortEn": "The relative vigor or ebb of each Phase within a specific seasonal chart.",
+      "shortZh": "五行在具体生月与全局配置中的强弱盛衰状态。"
+    },
+    {
+      "id": "shen-sha",
+      "hanzi": "神煞",
+      "pinyin": "shén shà",
+      "termEn": "Shensha",
+      "tier": "B",
+      "category": "Fate & Natal Charts",
+      "shortEn": "Auxiliary symbolic star-markers (Nobleman, Sky Horse, Peach Blossom)—not literal spirits or demons.",
+      "shortZh": "用于辅助刻画人事细节的吉凶符号标记（如天乙贵人、驿马、桃花），绝非神鬼。",
+      "avoidEn": "gods and demons"
+    },
+    {
+      "id": "zi-wei-dou-shu",
+      "hanzi": "紫微斗數 / 紫微斗数",
+      "pinyin": "zǐ wēi dǒu shù",
+      "termEn": "Zi Wei Dou Shu",
+      "tier": "C",
+      "category": "Fate & Natal Charts",
+      "shortEn": "Classical 12-Palace natal system placing 14 symbolic Major Stars via the Lunar Calendar.",
+      "shortZh": "依农历起盘、以十四主星分落十二宫的传统星命体系（注意「微」非花名「薇」）。",
+      "avoidEn": "紫薇 (common typo)",
+      "relatedHref": "/tools/zi-wei-dou-shu",
+      "relatedLabelEn": "Plot 12-Palace Chart",
+      "relatedLabelZh": "起紫微十二宫盘"
+    },
+    {
+      "id": "twelve-palaces",
+      "hanzi": "十二宮 / 十二宫",
+      "pinyin": "shí èr gōng",
+      "termEn": "Twelve Palaces",
+      "tier": "A",
+      "category": "Fate & Natal Charts",
+      "shortEn": "Twelve fixed life-domain chambers in Zi Wei Dou Shu—mechanically distinct from Western Ascendant houses.",
+      "shortZh": "紫微斗数中命宫、财帛、官禄等十二个固定人生领域宫位，机制不同于西方占星的 houses。",
+      "avoidEn": "twelve houses"
+    },
+    {
+      "id": "si-hua",
+      "hanzi": "四化",
+      "pinyin": "sì huà",
+      "termEn": "Four Transformations",
+      "tier": "A",
+      "category": "Fate & Natal Charts",
+      "shortEn": "Hua Lu (Abundance), Hua Quan (Authority), Hua Ke (Distinction), and Hua Ji (Focus/Friction).",
+      "shortZh": "随生年天干触发的化禄、化权、化科、化忌四种星曜动态转化。"
+    },
+    {
+      "id": "qi-zheng-si-yu",
+      "hanzi": "七政四餘 / 七政四余",
+      "pinyin": "qī zhèng sì yú",
+      "termEn": "Seven Governors and Four Remainders",
+      "tier": "A",
+      "category": "Fate & Natal Charts",
+      "shortEn": "China’s observational planetary astrology tracking real Sun, Moon, five planets, and lunar nodes—distinct from Zi Wei.",
+      "shortZh": "依据真实天文星历（日月五星加罗计气孛）推命的星宗体系，与紫微斗数根本不同。",
+      "relatedHref": "/lore/when-ptolemy-met-bazi-tian-bu-zhen-yuan",
+      "relatedLabelEn": "Read Sino-Western Essay",
+      "relatedLabelZh": "阅读《天步真原》专栏"
+    },
+    {
+      "id": "liu-ren",
+      "hanzi": "六壬",
+      "pinyin": "liù rén",
+      "termEn": "Liu Ren",
+      "tier": "C",
+      "category": "Divination & Three Styles",
+      "shortEn": "Event-divination system casting a cosmic board by setting the Monthly General atop the divination hour.",
+      "shortZh": "三式之一，以月将加占时起天地盘、演四课三传的精密占事体系。",
+      "relatedHref": "/lore/chinese-astrology-classics-in-japanese-archives",
+      "relatedLabelEn": "Early Liu Ren History",
+      "relatedLabelZh": "查看《占事略决》源流"
+    },
+    {
+      "id": "si-ke",
+      "hanzi": "四課 / 四课",
+      "pinyin": "sì kè",
+      "termEn": "Four Lessons",
+      "tier": "A",
+      "category": "Divination & Three Styles",
+      "shortEn": "The four foundational stem-branch pairings derived from the Liu Ren Heaven-Earth Plate.",
+      "shortZh": "大六壬起盘后由日干支与天地盘衍生的四组基础课式。"
+    },
+    {
+      "id": "san-chuan",
+      "hanzi": "三傳 / 三传",
+      "pinyin": "sān chuán",
+      "termEn": "Three Transmissions",
+      "tier": "A",
+      "category": "Divination & Three Styles",
+      "shortEn": "Initial, Middle, and Final Transmission tracking how an event unfolds in Liu Ren—not \"biographies.\"",
+      "shortZh": "大六壬初传、中传、末传，表征事件从发端、过程到结局的演变链条。",
+      "avoidEn": "three biographies"
+    },
+    {
+      "id": "tian-di-pan",
+      "hanzi": "天地盤 / 天地盘",
+      "pinyin": "tiān dì pán",
+      "termEn": "Heaven-Earth Plate",
+      "tier": "A",
+      "category": "Divination & Three Styles",
+      "shortEn": "The rotating Heaven Plate overlaid on the fixed Earth Plate forming the structural base of Liu Ren.",
+      "shortZh": "大六壬以动盘（天盘）覆于静盘（地盘）之上的基础盘式。"
+    },
+    {
+      "id": "yue-jiang",
+      "hanzi": "月將 / 月将",
+      "pinyin": "yuè jiàng",
+      "termEn": "Monthly General",
+      "tier": "A",
+      "category": "Divination & Three Styles",
+      "shortEn": "The zodiacal station occupied by the sun, changing at the twelve Medial Solar Terms.",
+      "shortZh": "太阳所在之十二星次，逢中气而换，为六壬起盘核心参数。"
+    },
+    {
+      "id": "twelve-generals",
+      "hanzi": "十二天將 / 十二天将",
+      "pinyin": "shí èr tiān jiàng",
+      "termEn": "Twelve Generals",
+      "tier": "A",
+      "category": "Divination & Three Styles",
+      "shortEn": "Twelve symbolic court-attendant roles in Liu Ren (Nobleman, Vermilion Bird, etc.)—not worshipped deities.",
+      "shortZh": "大六壬中贵人、螣蛇、朱雀等十二个象征性角色符号，并非宗教神祇。",
+      "avoidEn": "twelve gods, twelve deities"
+    },
+    {
+      "id": "liu-yao",
+      "hanzi": "六爻",
+      "pinyin": "liù yáo",
+      "termEn": "Liu Yao (Six Lines)",
+      "tier": "C",
+      "category": "Divination & Three Styles",
+      "shortEn": "Coin-cast hexagram divination pairing six lines with Earthly Branches, Six Relatives, and Six Creatures.",
+      "shortZh": "以掷钱成卦、纳甲配地支与六亲六兽断事的传统占卜体系。"
+    },
+    {
+      "id": "gua",
+      "hanzi": "卦",
+      "pinyin": "guà",
+      "termEn": "Hexagram",
+      "tier": "A",
+      "category": "Divination & Three Styles",
+      "shortEn": "A six-line symbolic figure composed of two stacked trigrams from the I Ching.",
+      "shortZh": "由六爻（上下两经卦）组成的《周易》六十四卦符号。"
+    },
+    {
+      "id": "shi-ying",
+      "hanzi": "世應 / 世应",
+      "pinyin": "shì yìng",
+      "termEn": "Self and Other",
+      "tier": "A",
+      "category": "Divination & Three Styles",
+      "shortEn": "The two anchor lines in a Liu Yao hexagram distinguishing the querent (Shi) from the counterpart (Ying).",
+      "shortZh": "六爻卦中分别定位求测者（世爻）与所测对象/环境（应爻）的两处坐标。"
+    },
+    {
+      "id": "qimen-dunjia",
+      "hanzi": "奇門遁甲 / 奇门遁甲",
+      "pinyin": "qí mén dùn jiǎ",
+      "termEn": "Qimen Dunjia",
+      "tier": "C",
+      "category": "Divination & Three Styles",
+      "shortEn": "One of the Three Styles, coordinating time, direction, Three Marvels, Eight Gates, and Nine Stars.",
+      "shortZh": "古代三式之一，统筹时空方位与奇门星仪的兵占、择时与占事体系。"
+    },
+    {
+      "id": "san-qi",
+      "hanzi": "三奇",
+      "pinyin": "sān qí",
+      "termEn": "Three Marvels",
+      "tier": "A",
+      "category": "Divination & Three Styles",
+      "shortEn": "The three auspicious Heavenly Stems Yi (乙), Bing (丙), and Ding (丁) in Qimen Dunjia.",
+      "shortZh": "奇门遁甲中的乙（日奇）、丙（月奇）、丁（星奇）三干。"
+    },
+    {
+      "id": "ba-men",
+      "hanzi": "八門 / 八门",
+      "pinyin": "bā mén",
+      "termEn": "Eight Gates",
+      "tier": "A",
+      "category": "Divination & Three Styles",
+      "shortEn": "The eight directional-action states in Qimen Dunjia (Open, Rest, Life, Harm, Delusion, Scenery, Death, Fear).",
+      "shortZh": "奇门遁甲中开、休、生、伤、杜、景、死、惊八门人事状态。"
+    },
+    {
+      "id": "jiu-xing",
+      "hanzi": "九星",
+      "pinyin": "jiǔ xīng",
+      "termEn": "Nine Stars",
+      "tier": "A",
+      "category": "Divination & Three Styles",
+      "shortEn": "Nine symbolic celestial-timing markers in Qimen Dunjia (not physical astronomical stars).",
+      "shortZh": "奇门遁甲中天蓬至天英九星符号，表天时气机，非天文实星。"
+    },
+    {
+      "id": "tai-yi",
+      "hanzi": "太乙",
+      "pinyin": "tài yǐ",
+      "termEn": "Tai Yi",
+      "tier": "C",
+      "category": "Divination & Three Styles",
+      "shortEn": "One of the Three Styles, historically reserved for macro-scale state cycles and climatic omens.",
+      "shortZh": "古代三式之首（太乙神数），传统用于推演国运大周期与天时灾异。"
+    },
+    {
+      "id": "san-shi",
+      "hanzi": "三式",
+      "pinyin": "sān shì",
+      "termEn": "Three Styles",
+      "tier": "A",
+      "category": "Divination & Three Styles",
+      "shortEn": "Collective name for China’s three highest classical cosmic-board systems: Liu Ren, Qimen Dunjia, and Tai Yi.",
+      "shortZh": "大六壬、奇门遁甲与太乙神数三大古典式占体系的合称。"
+    },
+    {
+      "id": "kanyu",
+      "hanzi": "堪輿 / 堪舆",
+      "pinyin": "kān yú",
+      "termEn": "Kanyu",
+      "tier": "B",
+      "category": "Kanyu & Feng Shui",
+      "shortEn": "Classical Chinese siting and landscape study (Feng Shui)—distinct from Western dotted-line geomancy.",
+      "shortZh": "中国传统相宅相墓与山川形气之学，不可误译为西方土占术 geomancy。",
+      "avoidEn": "geomancy"
+    },
+    {
+      "id": "luan-tou",
+      "hanzi": "巒頭 / 峦头",
+      "pinyin": "luán tóu",
+      "termEn": "Form School",
+      "tier": "A",
+      "category": "Kanyu & Feng Shui",
+      "shortEn": "The Kanyu lineage focused on visible mountain contours, water courses, and physical topography.",
+      "shortZh": "堪舆学中重实地山川走势、砂水形貌的「形势派」。"
+    },
+    {
+      "id": "li-qi",
+      "hanzi": "理氣 / 理气",
+      "pinyin": "lǐ qì",
+      "termEn": "Pattern School",
+      "tier": "A",
+      "category": "Kanyu & Feng Shui",
+      "shortEn": "The Kanyu lineage focused on compass bearings, trigrams, and cyclical time calculations.",
+      "shortZh": "堪舆学中重罗盘方位、卦理与元运时间推演的「理气派」。"
+    },
+    {
+      "id": "long-mai",
+      "hanzi": "龍脈 / 龙脉",
+      "pinyin": "lóng mài",
+      "termEn": "Dragon Vein",
+      "tier": "A",
+      "category": "Kanyu & Feng Shui",
+      "shortEn": "Continuous undulating mountain ridge lines traced from peak to valley in Form School siting.",
+      "shortZh": "形势派中蜿蜒起伏、气脉贯通的山脉走向。"
+    },
+    {
+      "id": "xue",
+      "hanzi": "穴",
+      "pinyin": "xué",
+      "termEn": "Node",
+      "tier": "B",
+      "category": "Kanyu & Feng Shui",
+      "shortEn": "The focal convergence point where landscape Qi gathers—not a literal cave or grave.",
+      "shortZh": "山川生气汇聚之焦点，译为 node 而不可直译 cave 或 grave。",
+      "avoidEn": "cave, grave"
+    },
+    {
+      "id": "sha-embrace",
+      "hanzi": "砂",
+      "pinyin": "shā",
+      "termEn": "Embrace",
+      "tier": "B",
+      "category": "Kanyu & Feng Shui",
+      "shortEn": "Surrounding hills flanking and sheltering a Kanyu node—not literal sand.",
+      "shortZh": "环抱护卫于穴场四周的山丘峰峦，并非字面意义的沙子（sand）。",
+      "avoidEn": "sand"
+    },
+    {
+      "id": "shui-kou",
+      "hanzi": "水口",
+      "pinyin": "shuǐ kǒu",
+      "termEn": "Water Mouth",
+      "tier": "A",
+      "category": "Kanyu & Feng Shui",
+      "shortEn": "The terrain gateway where rivers or streams enter and exit a valley basin.",
+      "shortZh": "水流进出盆地与局面的关锁山口。"
+    },
+    {
+      "id": "mingtang",
+      "hanzi": "明堂",
+      "pinyin": "míng táng",
+      "termEn": "Mingtang",
+      "tier": "C",
+      "category": "Kanyu & Feng Shui",
+      "shortEn": "The open, gathering terrace or courtyard immediately in front of a Kanyu node.",
+      "shortZh": "穴前或宅前开阔平缓、用以纳气聚水的空间。"
+    },
+    {
+      "id": "luopan",
+      "hanzi": "羅盤 / 罗盘",
+      "pinyin": "luó pán",
+      "termEn": "Luopan",
+      "tier": "C",
+      "category": "Kanyu & Feng Shui",
+      "shortEn": "The multi-ring Chinese magnetic compass inscribed with Stems, Branches, Trigrams, and 24 Mountains.",
+      "shortZh": "刻有八卦、干支与二十四山圈层的传统风水定向罗经。"
+    },
+    {
+      "id": "twenty-four-mountains",
+      "hanzi": "二十四山",
+      "pinyin": "èr shí sì shān",
+      "termEn": "Twenty-Four Mountains",
+      "tier": "A",
+      "category": "Kanyu & Feng Shui",
+      "shortEn": "Twenty-four 15° azimuth sectors on the Luopan formed by 12 Branches, 8 Stems, and 4 Corner Trigrams.",
+      "shortZh": "罗盘上每 15° 一格的二十四个精细方位（十二地支+八天干+四维卦）。"
+    },
+    {
+      "id": "xuan-kong",
+      "hanzi": "玄空",
+      "pinyin": "xuán kōng",
+      "termEn": "Xuan Kong",
+      "tier": "C",
+      "category": "Kanyu & Feng Shui",
+      "shortEn": "The Flying Star lineage of Pattern School Kanyu tracking 20-year periods across nine directional sectors.",
+      "shortZh": "理气派中以三元九运、九宫飞星推演宅运兴衰的玄空飞星体系。"
+    },
+    {
+      "id": "ze-ri",
+      "hanzi": "擇日 / 择日",
+      "pinyin": "zé rì",
+      "termEn": "Day Selection",
+      "tier": "A",
+      "category": "Day Selection",
+      "shortEn": "Classical hemerology selecting auspicious dates and hours for major events, attested since Qin Daybooks.",
+      "shortZh": "依历法干支与神煞选择宜忌吉日吉时的传统技艺，上溯战国秦汉《日书》。"
+    },
+    {
+      "id": "jian-chu",
+      "hanzi": "建除十二神",
+      "pinyin": "jiàn chú shí èr shén",
+      "termEn": "Twelve Jianchu Officers",
+      "tier": "A",
+      "category": "Day Selection",
+      "shortEn": "Twelve rotating daily quality markers (Establish, Remove, Full, Balance…) found in Shuihudi Qin slips and modern almanacs.",
+      "shortZh": "建、除、满、平、定、执、破、危、成、收、开、闭十二值日神，见于睡虎地秦简《日书》。"
+    },
+    {
+      "id": "tong-shu",
+      "hanzi": "通書 / 通书 · 黃曆 / 黄历",
+      "pinyin": "tōng shū / huáng lì",
+      "termEn": "Almanac",
+      "tier": "A",
+      "category": "Day Selection",
+      "shortEn": "Traditional printed daily calendars compiling solar terms, lunar dates, and folk day-selection notes.",
+      "shortZh": "汇集节气、农历与每日宜忌的民间实用历书（如《象吉通书》《玉匣记》）。"
+    },
+    {
+      "id": "tai-sui",
+      "hanzi": "太歲 / 太岁",
+      "pinyin": "tài suì",
+      "termEn": "Tai Sui",
+      "tier": "C",
+      "category": "Day Selection",
+      "shortEn": "The annual directional marker counter-orbiting Jupiter’s 12-year cycle.",
+      "shortZh": "与木星（岁星）十二年周期相对应的岁次方位神煞坐标。"
+    },
+    {
+      "id": "chong-sha",
+      "hanzi": "沖煞 / 冲煞",
+      "pinyin": "chōng shà",
+      "termEn": "Clash and Sha",
+      "tier": "A",
+      "category": "Day Selection",
+      "shortEn": "Directional or branch oppositions flagged as caution zones in day-selection almanacs.",
+      "shortZh": "择日通书中标注的方位冲克与避忌之煞。"
+    },
+    {
+      "id": "shushu",
+      "hanzi": "術數 / 术数 · 數術 / 数术",
+      "pinyin": "shù shù",
+      "termEn": "Shushu",
+      "tier": "B",
+      "category": "Canon & Institutions",
+      "shortEn": "Classical bibliographic category covering astronomy, calendrics, divination, Kanyu, and fate calculation—not Western \"numerology.\"",
+      "shortZh": "《汉书·艺文志》作「数术略」、《四库全书》作「术数类」，涵盖天文历算、占卜、堪舆与命理，绝非西方数字命理 numerology。",
+      "avoidEn": "numerology, occultism, superstition",
+      "relatedHref": "/canon",
+      "relatedLabelEn": "Browse 36 Catalogued Texts",
+      "relatedLabelZh": "查阅 36 部古籍总目"
+    },
+    {
+      "id": "fangshu",
+      "hanzi": "方術 / 方术",
+      "pinyin": "fāng shù",
+      "termEn": "Fangshu",
+      "tier": "B",
+      "category": "Canon & Institutions",
+      "shortEn": "A broader Han-era umbrella encompassing Shushu alongside medicine, alchemy, and technical arts.",
+      "shortZh": "比术数更宽泛的传统称谓，兼括医术、方技、炼丹与占候。"
+    },
+    {
+      "id": "siku-quanshu",
+      "hanzi": "四庫全書 / 四库全书",
+      "pinyin": "sì kù quán shū",
+      "termEn": "Siku Quanshu",
+      "tier": "C",
+      "category": "Canon & Institutions",
+      "shortEn": "The 18th-century Qing Imperial Library; Volumes 108–111 of its Catalogue canonized 50 Shushu works and reviewed ~130 more.",
+      "shortZh": "清乾隆朝官修大型丛书，其总目卷 108–111 著录术数 50 部、存目约 130 部。",
+      "relatedHref": "/canon",
+      "relatedLabelEn": "Explore Siku Canon",
+      "relatedLabelZh": "浏览四库术数总目"
+    },
+    {
+      "id": "siku-catalogue",
+      "hanzi": "四庫全書總目 / 四库全书总目",
+      "pinyin": "sì kù quán shū zǒng mù",
+      "termEn": "Siku Quanshu Catalogue",
+      "tier": "A",
+      "category": "Canon & Institutions",
+      "shortEn": "The annotated imperial bibliography accompanying Siku Quanshu, prized for its critical authentication notices.",
+      "shortZh": "附有逐书考辨提要的官修总目，是今日辨析术数版本真伪的首要抓手。"
+    },
+    {
+      "id": "ti-yao",
+      "hanzi": "提要",
+      "pinyin": "tí yào",
+      "termEn": "Abstract / Critical Notice",
+      "tier": "A",
+      "category": "Canon & Institutions",
+      "shortEn": "The editorial commentary prefixed to each book in the Siku Catalogue assessing authorship, date, and merit.",
+      "shortZh": "四库馆臣附于每书之前的版本源流与真伪评述。"
+    },
+    {
+      "id": "cun-mu",
+      "hanzi": "存目",
+      "pinyin": "cún mù",
+      "termEn": "Listed-but-Not-Included",
+      "tier": "A",
+      "category": "Canon & Institutions",
+      "shortEn": "Books recorded with a critical notice in the Siku Catalogue whose full text was excluded from the Imperial Library.",
+      "shortZh": "四库仅著录书名与提要而不收入正文之书，包含大量珍贵民间术数文献。"
+    }
+  ],
+  "dangerousTerms": [
+    {
+      "id": "danger-qi",
+      "hanzi": "氣 / 气",
+      "pinyin": "qì",
+      "preferred": "Qi",
+      "avoid": "energy, vital energy, life force",
+      "whyEn": "In physics, energy is a quantifiable scalar (joules). Rendering Qi as \"energy\" forces a classical Chinese cosmological concept into a New Age frame.",
+      "whyZh": "energy 是可测量的物理量（焦耳），把气译成 energy 等于将中国概念硬塞进西方新纪元框架。",
+      "confusionEn": "Medical Qi, Feng Shui Qi, and BaZi seasonal Qi are contextual applications of one unified concept—not three unrelated forces.",
+      "confusionZh": "中医之气、风水之气、命理之气旺，是同一概念在不同领域的语境应用，并非三种毫无关系的神秘力量。"
+    },
+    {
+      "id": "danger-wuxing",
+      "hanzi": "五行",
+      "pinyin": "wǔ xíng",
+      "preferred": "Five Phases (Wu Xing)",
+      "avoid": "Five Elements (as primary academic term)",
+      "whyEn": "\"Elements\" implies static building-block substances like Greek earth/air/fire/water; Wu Xing literally means \"five movements\"—dynamic processes.",
+      "whyZh": "Elements 暗示静态构成物质，五行意为“五种运行方式”，重过程转化而非静态材料。",
+      "confusionEn": "Note: We keep \"Five Elements\" alongside \"Five Phases\" on search-facing tool headers so newcomers can find the page, then clarify the distinction inside.",
+      "confusionZh": "注：工具页标题为照顾海外检索习惯保留 Five Elements 作桥梁词，学术正文与术语契约主推 Five Phases。"
+    },
+    {
+      "id": "danger-du",
+      "hanzi": "度",
+      "pinyin": "dù",
+      "preferred": "du (leave untranslated)",
+      "avoid": "degree",
+      "whyEn": "Classical Chinese astronomy divided the celestial circle into 365.25 du (one day of solar travel), not 360 degrees. Translating it as \"degree\" causes systematic calculation confusion.",
+      "whyZh": "中国传统天文圆周为 365.25 度（太阳一日之行），并非 360° 制，直译 degree 会导致历算机制误解。"
+    },
+    {
+      "id": "danger-gong",
+      "hanzi": "宮 / 宫",
+      "pinyin": "gōng",
+      "preferred": "Palace",
+      "avoid": "house",
+      "whyEn": "Western astrological houses are empty spatial slices calculated from the Ascendant; Zi Wei Dou Shu’s Twelve Palaces are fixed life-domain titles (Life, Wealth, Career…).",
+      "whyZh": "西方占星的 houses 由上升点切分；紫微十二宫是固定人生领域名，译成 house 会把机制讲错。"
+    },
+    {
+      "id": "danger-yongshen",
+      "hanzi": "用神",
+      "pinyin": "yòng shén",
+      "preferred": "favorable element (BaZi) / focus line (Liu Yao)",
+      "avoid": "Useful God",
+      "whyEn": "A classic cross-system homonym: in BaZi it means the element restoring balance to the Day Master; in Liu Yao it means the specific hexagram line representing the question asked.",
+      "whyZh": "典型同形异义词：八字指对日主有利的平衡五行，六爻指代表所问之事的那一爻，必须分译。"
+    },
+    {
+      "id": "danger-guan",
+      "hanzi": "官",
+      "pinyin": "guān",
+      "preferred": "Officer (in Ten Gods)",
+      "avoid": "official, government official",
+      "whyEn": "In BaZi Ten Gods, Guan is a structural relationship (the phase that disciplines the Day Master), not a civil-service job title.",
+      "whyZh": "十神中的「官」是克制日主的关系符号，并非字面意义上的政府官职。"
+    },
+    {
+      "id": "danger-shishen",
+      "hanzi": "十神",
+      "pinyin": "shí shén",
+      "preferred": "Ten Gods (with clarifier)",
+      "avoid": "treating them as literal deities",
+      "whyEn": "Although \"Ten Gods\" is an imperfect literal translation, it is universally searched. Always clarify on first mention that they are relational categories, not spirits.",
+      "whyZh": "Ten Gods 虽译名不佳但已成国际通行词，首次出现必加括注说明其为“十种关系类别，非神祇”。"
+    },
+    {
+      "id": "danger-shensha",
+      "hanzi": "神煞",
+      "pinyin": "shén shà",
+      "preferred": "Shensha",
+      "avoid": "gods and demons",
+      "whyEn": "Functionally these are symbolic fortune/caution markers; calling them \"gods and demons\" misleads readers into assuming polytheistic demonology.",
+      "whyZh": "功能上是吉凶符号标记，直译 gods and demons 会让海外读者误以为是多神教驱魔体系。"
+    },
+    {
+      "id": "danger-tianjiang",
+      "hanzi": "十二天將 / 十二天将",
+      "pinyin": "shí èr tiān jiàng",
+      "preferred": "Twelve Generals",
+      "avoid": "twelve gods, twelve deities",
+      "whyEn": "In Da Liu Ren, these twelve figures (Nobleman, Vermilion Bird, White Tiger…) are symbolic functional roles on the cosmic board, not deities.",
+      "whyZh": "六壬十二天将是盘面上的十二个象征性职能角色，不是宗教意义上的神明。"
+    },
+    {
+      "id": "danger-kanyu",
+      "hanzi": "堪輿 / 堪舆",
+      "pinyin": "kān yú",
+      "preferred": "Kanyu",
+      "avoid": "geomancy",
+      "whyEn": "Western geomancy is a completely separate medieval divination method using dots and lines in earth—a classic \"false friend\" unrelated to Chinese landscape siting.",
+      "whyZh": "西方 geomancy 是靠点线成卦的土占术，与中国堪舆风水风马牛不相及，属于典型假朋友。"
+    },
+    {
+      "id": "danger-xue",
+      "hanzi": "穴",
+      "pinyin": "xué",
+      "preferred": "node",
+      "avoid": "cave, grave",
+      "whyEn": "In Kanyu, Xue marks the focal point where terrain Qi converges; translating it as \"cave\" or \"grave\" immediately distorts the concept.",
+      "whyZh": "风水之「穴」是地形生气凝聚之点，译为 cave 或 grave 会立刻误导成洞穴或单纯墓葬。"
+    },
+    {
+      "id": "danger-sha",
+      "hanzi": "砂",
+      "pinyin": "shā",
+      "preferred": "embrace",
+      "avoid": "sand",
+      "whyEn": "In Kanyu topography, Sha refers to the protective hills and ridges embracing a site—never literal sand.",
+      "whyZh": "风水之「砂」指穴场四周环抱护卫的山丘，绝非字面意义的沙子。"
+    },
+    {
+      "id": "danger-shushu",
+      "hanzi": "術數 / 术数",
+      "pinyin": "shù shù",
+      "preferred": "Shushu",
+      "avoid": "numerology, occultism, superstition",
+      "whyEn": "Numerology refers specifically to Western number mysticism, while occultism carries pejorative overtones. Shushu is a formal imperial bibliographic category spanning six technical subfields.",
+      "whyZh": "numerology 特指西方数字命理，occultism 带神秘学贬义；术数在四库中是涵盖六大子目的正式学术分类。",
+      "confusionEn": "Note: \"Shushu\" (數術) in the Han Shu and \"Shushu\" (術數) in Siku Quanshu invert the character order and represent two distinct bibliographic eras.",
+      "confusionZh": "注意：《汉书·艺文志》作「数术略」、《四库全书》作「术数类」，同字异序代表两套不同时代的目录传统。"
+    },
+    {
+      "id": "danger-ziwei-typo",
+      "hanzi": "紫微 vs 紫薇",
+      "pinyin": "zǐ wēi",
+      "preferred": "紫微 (Purple Enclosure Star Zone)",
+      "avoid": "紫薇 (Crape Myrtle flower — common typo)",
+      "whyEn": "Not a translation issue but a pervasive character error even among native speakers: 紫微 refers to the circumpolar Purple Forbidden Enclosure (imperial star region), whereas 紫薇 with the grass radical is a flowering tree.",
+      "whyZh": "极高频错别字辨析：「紫微」指北极紫微垣帝座星区；带草字头的「紫薇」是花卉名，二者不可混淆。"
+    },
+    {
+      "id": "danger-sanchuan",
+      "hanzi": "三傳 / 三传",
+      "pinyin": "sān chuán",
+      "preferred": "Three Transmissions",
+      "avoid": "three biographies, three commentaries",
+      "whyEn": "In Liu Ren, chuan denotes the three sequential stages through which an affair transmits (Initial, Middle, Final)—not literary commentaries like the Three Commentaries on the Spring and Autumn Annals.",
+      "whyZh": "六壬之「传」指事件初、中、末三阶段递传，区别于《春秋》三传的“传注”或“传记”义。"
+    }
+  ],
+  "falseFriends": [
+    {
+      "englishWord": "energy",
+      "readerAssumesEn": "Measurable physical energy",
+      "readerAssumesZh": "物理能量（焦耳）",
+      "realityEn": "Not Qi (氣)",
+      "realityZh": "不是「气」"
+    },
+    {
+      "englishWord": "element",
+      "readerAssumesEn": "Static material substance",
+      "readerAssumesZh": "静态构成物质",
+      "realityEn": "Not Wu Xing (dynamic phases)",
+      "realityZh": "不是「五行」（过程流转）"
+    },
+    {
+      "englishWord": "house",
+      "readerAssumesEn": "Western Ascendant sector",
+      "readerAssumesZh": "西方占星上升宫位",
+      "realityEn": "Not Chinese Palace (fixed domain)",
+      "realityZh": "不是紫微「宫」（固定领域）"
+    },
+    {
+      "englishWord": "degree",
+      "readerAssumesEn": "360° circle division",
+      "readerAssumesZh": "360 度圆周制",
+      "realityEn": "Not classical du (365.25 divisions)",
+      "realityZh": "不是中国古天文「度」（365.25 度制）"
+    },
+    {
+      "englishWord": "geomancy",
+      "readerAssumesEn": "Western earth-dot divination",
+      "readerAssumesZh": "西方土占术（点线成卦）",
+      "realityEn": "Not Kanyu / Feng Shui",
+      "realityZh": "不是中国「堪舆」"
+    },
+    {
+      "englishWord": "astrology",
+      "readerAssumesEn": "Live planetary observation",
+      "readerAssumesZh": "实测行星天象推命",
+      "realityEn": "BaZi & Zi Wei use calendars, not live planets",
+      "realityZh": "八字与紫微依历法，非实测天象"
+    },
+    {
+      "englishWord": "horoscope",
+      "readerAssumesEn": "Birth-moment sky map",
+      "readerAssumesZh": "出生瞬间天宫图",
+      "realityEn": "Neither BaZi nor Zi Wei plots a sky map",
+      "realityZh": "八字、紫微均不画天文星图"
+    },
+    {
+      "englishWord": "constellation",
+      "readerAssumesEn": "12 ecliptic zodiac signs",
+      "readerAssumesZh": "黄道十二星座",
+      "realityEn": "Not 28 Lunar Mansions (equatorial)",
+      "realityZh": "不是「二十八宿」（赤道星官体系）"
+    },
+    {
+      "englishWord": "karma",
+      "readerAssumesEn": "Indian karmic retribution",
+      "readerAssumesZh": "印度宗教业力因果",
+      "realityEn": "Not part of classical Chinese Shushu",
+      "realityZh": "中国传统术数无此概念"
+    },
+    {
+      "englishWord": "chakra",
+      "readerAssumesEn": "Yogic energy centers",
+      "readerAssumesZh": "印度瑜伽脉轮",
+      "realityEn": "Not part of classical Chinese Shushu",
+      "realityZh": "中国传统术数无此概念"
+    }
+  ],
+  "doNotTranslate": [
+    {
+      "pinyin": "Qi",
+      "hanzi": "氣 / 气"
+    },
+    {
+      "pinyin": "BaZi",
+      "hanzi": "八字"
+    },
+    {
+      "pinyin": "Zi Wei Dou Shu",
+      "hanzi": "紫微斗數 / 紫微斗数"
+    },
+    {
+      "pinyin": "Liu Ren",
+      "hanzi": "六壬"
+    },
+    {
+      "pinyin": "Liu Yao",
+      "hanzi": "六爻"
+    },
+    {
+      "pinyin": "Qimen Dunjia",
+      "hanzi": "奇門遁甲 / 奇门遁甲"
+    },
+    {
+      "pinyin": "Tai Yi",
+      "hanzi": "太乙"
+    },
+    {
+      "pinyin": "Xuan Kong",
+      "hanzi": "玄空"
+    },
+    {
+      "pinyin": "Mingtang",
+      "hanzi": "明堂"
+    },
+    {
+      "pinyin": "Luopan",
+      "hanzi": "羅盤 / 罗盘"
+    },
+    {
+      "pinyin": "Taiji",
+      "hanzi": "太極 / 太极"
+    },
+    {
+      "pinyin": "Siku Quanshu",
+      "hanzi": "四庫全書 / 四库全书"
+    },
+    {
+      "pinyin": "Shushu",
+      "hanzi": "術數 / 术数"
+    },
+    {
+      "pinyin": "Fangshu",
+      "hanzi": "方術 / 方术"
+    },
+    {
+      "pinyin": "Shensha",
+      "hanzi": "神煞"
+    },
+    {
+      "pinyin": "Nayin",
+      "hanzi": "納音 / 纳音"
+    },
+    {
+      "pinyin": "Tai Sui",
+      "hanzi": "太歲 / 太岁"
+    }
+  ]
+}
